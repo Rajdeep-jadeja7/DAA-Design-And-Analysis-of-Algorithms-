@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-20T07:40:48.946Z",
+  "updatedAt": "2026-12-05T17:22:30.382Z",
   "problems": [
     {
       "frontendId": "1",
@@ -924,6 +924,26 @@
           "path": "DAA-Leetcode/3194-minimum-average-of-smallest-and-largest-elements/3194-minimum-average-of-smallest-and-largest-elements.py",
           "sha": "5743f47deae6269ec299c6a82f38c46070cc78a0",
           "lastSyncedAt": "2026-11-16T15:47:09.507Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3285",
+      "title": "Find Indices of Stable Mountains",
+      "slug": "find-indices-of-stable-mountains",
+      "problemName": "3285-find-indices-of-stable-mountains",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-indices-of-stable-mountains/",
+      "folderPath": "DAA-Leetcode/3285-find-indices-of-stable-mountains/",
+      "readmePath": "DAA-Leetcode/3285-find-indices-of-stable-mountains/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3285-find-indices-of-stable-mountains.py",
+          "path": "DAA-Leetcode/3285-find-indices-of-stable-mountains/3285-find-indices-of-stable-mountains.py",
+          "sha": "4973b273441d59d0fec098ede6bba8f42441866c",
+          "lastSyncedAt": "2026-12-05T17:22:30.382Z"
         }
       ]
     },
