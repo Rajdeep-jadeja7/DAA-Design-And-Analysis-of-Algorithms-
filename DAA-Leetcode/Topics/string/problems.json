@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-25T09:39:22.994Z",
+  "updatedAt": "2026-12-09T04:42:03.603Z",
   "problems": [
     {
       "frontendId": "14",
@@ -164,6 +164,26 @@
           "path": "DAA-Leetcode/0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.py",
           "sha": "968456e42fbf267fe538c9d7f82f37c32ba5e089",
           "lastSyncedAt": "2026-08-29T10:21:27.687Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "557",
+      "title": "Reverse Words in a String III",
+      "slug": "reverse-words-in-a-string-iii",
+      "problemName": "0557-reverse-words-in-a-string-iii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string-iii/",
+      "folderPath": "DAA-Leetcode/0557-reverse-words-in-a-string-iii/",
+      "readmePath": "DAA-Leetcode/0557-reverse-words-in-a-string-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0557-reverse-words-in-a-string-iii.py",
+          "path": "DAA-Leetcode/0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.py",
+          "sha": "63be053168457ea633288179aef2d50588a8610f",
+          "lastSyncedAt": "2026-12-09T04:42:03.603Z"
         }
       ]
     },
