@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T17:22:30.382Z",
+  "updatedAt": "2026-12-26T06:14:17.257Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1144,6 +1144,26 @@
           "path": "DAA-Leetcode/3731-find-missing-elements/3731-find-missing-elements.py",
           "sha": "d20d044e3edd341284ebb2b3678b2963c2e0f43b",
           "lastSyncedAt": "2026-10-18T10:53:26.079Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "DAA-Leetcode/3842-toggle-light-bulbs/",
+      "readmePath": "DAA-Leetcode/3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3842-toggle-light-bulbs.py",
+          "path": "DAA-Leetcode/3842-toggle-light-bulbs/3842-toggle-light-bulbs.py",
+          "sha": "0f1698306cb3f0a4f7b469fcdc9f8d6012b9a0fe",
+          "lastSyncedAt": "2026-12-26T06:14:17.257Z"
         }
       ]
     },
